@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drag and Drop Feature</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <div class="input">
+            <input type="text" placeholder="Enter your task" id="task">
+            <button class="create">Create Task</button>
+        </div>
+        <div class="contField">
+            <div class="field1">
+                <h2>Todo List</h2>
+                <div class="card" draggable="true">
+                    <p>Buy groceries</p>
+                </div>
+                <div class="card" draggable="true">
+                    <p>Complete JavaScript practice</p>
+                </div>
+                <div class="card" draggable="true">
+                    <p>Review DSA course lesson</p>
+                </div>
+                <div class="card" draggable="true">
+                    <p>Work on mini project UI</p>
+                </div>
+            </div>
+            <div class="field2">
+                <h2>Completed Task</h2>
+                <div class="card" draggable="true">
+                    <p>Clean workspace</p>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
